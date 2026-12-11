@@ -27,7 +27,17 @@
     "@istanbuljs/load-nyc-config": {
       "js-yaml": "^3.15.2"
     },
-    "webpack-dev-middleware": "7.4.6"
+    "webpack-dev-middleware": "7.4.6",
+    "cross-spawn": "^7.1.0",
+    "proxy-addr": "^2.0.8",
+    "resolve-url-loader": "^5.0.0",
+    "websocket-driver": "^0.8.0",
+    "body-parser": "^1.20.9",
+    "brace-expansion@1": "^1.1.20",
+    "brace-expansion@2": "^2.1.6",
+    "follow-redirects": "^1.16.1",
+    "launch-editor": "^2.14.2",
+    "node-forge": "^1.4.1"
   },
   "browserslist": {
     "production": [
