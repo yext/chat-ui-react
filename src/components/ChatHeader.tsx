@@ -49,7 +49,7 @@ const aiSignpostDefaults = {
  */
 export interface ChatHeaderProps {
   /**
-   * The headers's title text, essentially how the chat window identifies itself to the user.
+   * The header's title text, essentially how the chat window identifies itself to the user.
    */
   title: string;
   /**
@@ -64,9 +64,9 @@ export interface ChatHeaderProps {
   showCloseButton?: boolean;
   /** A function which is called when the close button is clicked.  */
   onClose?: () => void;
-  /**  Custom icon for for restart button. */
+  /**  Custom icon for restart button. */
   restartButtonIcon?: JSX.Element;
-  /**  Custom icon for for close button. */
+  /**  Custom icon for close button. */
   closeButtonIcon?: JSX.Element;
   /** Whether to hide the AI signpost. Defaults to false. */
   hideAISignpost?: boolean;

@@ -2,7 +2,7 @@
 
 ### Unit Testing
 
-We use Jest as our framework for unit tests. The jest tests files follow the pattern `**.test.ts(x)`. Execute the unit tests with the following command:
+We use Jest as our framework for unit tests. The jest test files follow the pattern `**.test.ts(x)`. Execute the unit tests with the following command:
 
 ```
 npm run test
@@ -10,7 +10,7 @@ npm run test
 
 ### Test Site
 
-To facilitate manual verification, a React test site has been setup in `/test-site`. There is an App component with `ChatPanel` and `ChatPopUp` components configured.
+To facilitate manual verification, a React test site has been set up in `/test-site`. There is an App component with `ChatPanel` and `ChatPopUp` components configured.
 
 To set up the test site, make sure you have a `.env` file configured following the `.sample.env` file. Then, run the following commands:
 
@@ -21,7 +21,7 @@ npm run start
 
 ### Storybook
 
-chat-ui-react also support a component preview site, power by storybook framework. Each preview, or story, is defined under the `**.stories.tsx` files in the `/tests` folder.
+chat-ui-react also supports a component preview site, powered by the storybook framework. Each preview, or story, is defined under the `**.stories.tsx` files in the `/tests` folder.
 
 To view storybook site locally, run `npm run storybook`
 

@@ -253,7 +253,7 @@ export function ChatPopUp(props: ChatPopUpProps) {
             />
           )}
           {ctaLabel && (
-            // the div container is needed to islate the expand CSS animation
+            // the div container is needed to isolate the expand CSS animation
             <div className={cssClasses.ctaLabelContainer}>
               <button
                 onClick={onClick}

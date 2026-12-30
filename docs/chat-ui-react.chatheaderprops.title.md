@@ -4,7 +4,7 @@
 
 ## ChatHeaderProps.title property
 
-The headers's title text, essentially how the chat window identifies itself to the user.
+The header's title text, essentially how the chat window identifies itself to the user.
 
 **Signature:**
 

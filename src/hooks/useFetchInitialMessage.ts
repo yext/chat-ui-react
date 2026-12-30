@@ -4,7 +4,7 @@ import { useDefaultHandleApiError } from "../hooks/useDefaultHandleApiError";
 
 /**
  * Sends a request to Chat API to fetch the initial message when the
- * conversation first start or when the message history is reset.
+ * conversation first starts or when the message history is reset.
  *
  * @internal
  *

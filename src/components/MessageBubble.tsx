@@ -158,7 +158,7 @@ export function MessageBubble({
             <div className={textCssClasses}>{message.text}</div>
           )}
         </div>
-        {/* fallback on empty space here to perserve the height for timestamp div */}
+        {/* fallback on empty space here to preserve the height for timestamp div */}
         {showTimestamp && (
           <div className={timestampCssClasses}>
             {message.timestamp ? formatTimestamp(message.timestamp) : " "}

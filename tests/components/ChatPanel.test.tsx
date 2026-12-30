@@ -260,7 +260,7 @@ describe("loadSessionState works as expected", () => {
 
     expect(consoleWarnSpy).toBeCalledTimes(1);
     expect(consoleWarnSpy).toBeCalledWith(
-      "Unabled to load saved panel state: error parsing state."
+      "Unable to load saved panel state: error parsing state."
     );
   });
 });

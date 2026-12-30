@@ -3,7 +3,7 @@ import { setupServer } from "msw/node";
 import { chatresponse } from "./response";
 /**
  * Mock Chat Core by intercepting Chat API requests on network level using Mock Service Worker (MSW).
- * This ensures unit tests doesn't send actual requests to Chat API. Any unhandled requests are dropped
+ * This ensures unit tests don't send actual requests to Chat API. Any unhandled requests are dropped
  * and logged as warnings.
  */
 export const mswHandlers: RequestHandler[] = [

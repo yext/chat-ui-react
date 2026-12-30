@@ -4,7 +4,7 @@
 
 ## ChatHeaderProps.closeButtonIcon property
 
-Custom icon for for close button.
+Custom icon for close button.
 
 **Signature:**
 

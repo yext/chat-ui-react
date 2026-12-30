@@ -324,7 +324,7 @@ export const loadSessionState = (conversationId: string): PanelState => {
       const parsedState: PanelState = JSON.parse(savedState);
       return parsedState;
     } catch (e) {
-      console.warn("Unabled to load saved panel state: error parsing state.");
+      console.warn("Unable to load saved panel state: error parsing state.");
       localStorage.removeItem(
         getStateLocalStorageKey(hostname, conversationId)
       );

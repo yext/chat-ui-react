@@ -4,7 +4,7 @@
 
 ## ChatHeaderProps.restartButtonIcon property
 
-Custom icon for for restart button.
+Custom icon for restart button.
 
 **Signature:**
 

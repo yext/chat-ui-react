@@ -69,7 +69,7 @@ JSX.Element
 
 </td><td>
 
-_(Optional)_ Custom icon for for close button.
+_(Optional)_ Custom icon for close button.
 
 
 </td></tr>
@@ -145,7 +145,7 @@ JSX.Element
 
 </td><td>
 
-_(Optional)_ Custom icon for for restart button.
+_(Optional)_ Custom icon for restart button.
 
 
 </td></tr>
@@ -202,7 +202,7 @@ string
 
 </td><td>
 
-The headers's title text, essentially how the chat window identifies itself to the user.
+The header's title text, essentially how the chat window identifies itself to the user.
 
 
 </td></tr>

@@ -24,7 +24,7 @@ export interface InitialMessagePopUpCssClasses {
 interface InitialMessagePopUpProps {
   /** CSS classes for customizing the component styling. */
   customCssClasses?: InitialMessagePopUpCssClasses;
-  /** Function to call when user click on the close button */
+  /** Function to call when user clicks on the close button */
   onClose: () => void;
 }
 

@@ -1,6 +1,6 @@
 /**
  * Append styleless css classnames that user can target to add custom styling to components.
- * The classes follows a format of "yext-chat-component-name__css-interface-field-name".
+ * The classes follow a format of "yext-chat-component-name__css-interface-field-name".
  *
  * @example
  * the styleless css class name for {@link MessageBubble}'s "message__bot" field defined
